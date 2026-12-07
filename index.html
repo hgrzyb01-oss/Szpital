@@ -121,7 +121,7 @@
                     <span id="vision-text" class="font-bold text-amber-300 tabular-nums">100%</span>
                 </div>
                 <span id="gun-badge" class="hidden bg-amber-950/90 border border-amber-400/70 text-amber-200 px-1.5 py-0.5 rounded font-extrabold">
-                    🔫 PISTOLET
+                    🔫 <span id="ammo-count">∞</span>
                 </span>
                 <span id="poison-indicator" class="hidden font-meme font-bold text-amber-300 animate-pulse">💊 XANAX-TOX</span>
             </div>
@@ -222,7 +222,7 @@
         <div id="start-screen" class="fixed inset-0 bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-3 z-30 overflow-y-auto">
             <div class="max-w-lg w-full my-auto bg-slate-900/95 border border-purple-700/80 rounded-2xl p-4 sm:p-5 shadow-2xl text-center">
                 <div class="inline-block px-2.5 py-0.5 rounded-full bg-yellow-950/90 border border-yellow-500/70 text-yellow-300 text-[10px] font-bold tracking-wider uppercase mb-1.5">
-                    3 Pełne Poziomy • Halucynacje, Mutacje & Biedronka
+                    3 Pełne Poziomy • Halucynacje, Mutacje & Biedronka — Piekło na Promocji
                 </div>
                 <h1 class="font-gothic text-lg sm:text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-purple-300 via-amber-200 to-yellow-400 mb-2">
                     XANAXAR — SZPITAL, PARKING I KIEROWNIK REJONOWY
@@ -230,12 +230,12 @@
                 <p class="text-slate-200 text-xs sm:text-[13px] leading-relaxed mb-3 bg-slate-950/75 p-2.5 rounded-xl border border-purple-900/60">
                     <strong class="text-amber-300">Poziom 1:</strong> Ucieczka ze szpitala przed diabłami, mopami, białymi kitlami i <strong class="text-fuchsia-400">Magiem Xanaxarem</strong>.<br>
                     <strong class="text-amber-300">Poziom 2:</strong> Nocny <strong class="text-emerald-300">parking</strong>, gadające gołębie i <strong>zawinięcie pistoletu ochroniarzowi</strong>.<br>
-                    <strong class="text-yellow-300">Poziom 3:</strong> Szturm na <strong class="text-yellow-400">Biedronkę</strong>, <strong class="text-rose-400">Kierownika Rejonowego</strong> oraz <strong>zwrot akcji z Kasą i Koszykiem</strong>!
+                    <strong class="text-yellow-300">Poziom 3:</strong> <strong class="text-yellow-400">Biedronka – Piekło na Promocji</strong>, hordy demonów, <strong class="text-rose-400">Kierownik Zagłady</strong> oraz <strong>zwrot akcji z Kasą i Koszykiem</strong>!
                 </p>
 
                 <div class="grid grid-cols-2 gap-2 text-left bg-slate-950/80 p-2.5 rounded-xl border border-slate-800 mb-3.5 text-[11px] sm:text-xs">
                     <div><strong class="text-rose-300">🌀 Halucynacje / Negatyw:</strong> <span class="text-slate-400">Paraliżuje, zmienia kolory lub wywołuje wizje.</span></div>
-                    <div><strong class="text-fuchsia-300">👹 Mutacja Mobków:</strong> <span class="text-slate-400">W wizji ludzie zamieniają się w potwory!</span></div>
+                    <div><strong class="text-fuchsia-300">👹 Piekło na Promocji:</strong> <span class="text-slate-400">Fale demonów, wózki, regały i wybuchy!</span></div>
                     <div><strong class="text-amber-300">🧬 Efekt Giganta:</strong> <span class="text-slate-400">Piguły i cenówki powiększają pacjenta!</span></div>
                     <div><strong class="text-yellow-300">🛒 Zwrot przy Kasach:</strong> <span class="text-slate-400">Pędzący koszyk i wściekła kasa samoobsługowa!</span></div>
                 </div>
@@ -248,7 +248,7 @@
                         🚗 Poziom 2 (Parking)
                     </button>
                     <button id="start-lvl3-btn" type="button" class="bg-amber-950 hover:bg-amber-900 border border-amber-400/80 px-3 py-2.5 rounded-xl text-yellow-200 font-bold text-xs cursor-pointer transition">
-                        🐞 Poziom 3 (Biedronka)
+                        🐞 Poziom 3 (Piekło na Promocji)
                     </button>
                 </div>
             </div>
@@ -331,7 +331,7 @@
                         <div class="text-[11px] sm:text-xs text-slate-800 space-y-1 leading-snug">
                             <p><strong>Prawda wychodzi na jaw!</strong> Żadnych wielookich bestii, negatywu ani powiększenia nie było — to tylko objawy choroby psychicznej.</p>
                             <p>🧹 „Magiczna Miotła” to <strong>szczotka pani Halinki</strong>, a zawinięty „pistolet” to <strong>zabawka na kuleczki z kosza z promocjami</strong>!</p>
-                            <p>🏪 „Kierownik Rejonowy” w Biedronce po prostu sprawdzał terminy ważności jogurtów, a „wściekła kasa” po prostu piszczała o brak zeskanowanego produktu.</p>
+                            <p>🏪 „Kierownik Zagłady” w Biedronce po prostu sprawdzał terminy ważności jogurtów, a „wściekła kasa” po prostu piszczała o brak zeskanowanego produktu.</p>
                             <p>🩺 Psychiatra Xanaxar spokojnie powtarzał: <em>„Masz, to ci pomoże. Jesteś chory.”</em></p>
                         </div>
                     </div>
@@ -384,7 +384,7 @@
             "Ssszyyy... ściany szpitala zmieniają kształt...",
             "Widzisz te wielookie bestie zamiast ludzi?",
             "Zawinięty pistolet z parkingu ciąży w kieszeni...",
-            "Kierownik rejonowy zamyka alejkę numer cztery!",
+            "Kierownik zagłady zamyka alejkę numer cztery!",
             "Obraz wpada w negatyw — trzymaj mocno miotłę!",
             "Gołębie na dachu planują kolejny nalot...",
             "Sssz-sz-sz... nie daj się sparaliżować strzykawką!",
@@ -396,7 +396,7 @@
             "Gruuu! Okruchy należą do nas, pacjencie!",
             "Gru-gru! Widać Cię nawet w negatywie!",
             "Widziałem jak zawinąłeś pistolet ochroniarzowi!",
-            "Gruuu! Kierownik rejonowy już idzie z paleciakiem!",
+            "Gruuu! Kierownik zagłady już idzie z paleciakiem!",
             "Zrzucamy pióra na ten Twój oddział!"
         ];
 
@@ -404,8 +404,15 @@
             "Stój! Wracaj na oddział!",
             "Ej, oddawaj ten pistolet, panie pacjencie!",
             "Tu jest strefa monitorowana, ani kroku dalej!",
-            "Kierownik rejonowy już został powiadomiony!",
+            "Kierownik zagłady już został powiadomiony!",
             "Odkładaj tę szczotkę, człowieku!"
+        ];
+
+        const BIEDRONKA_HELL_LINES = [
+            "KASA SAMOOBSŁUGOWA WZYWA POMOC!",
+            "PROMOCJA: 3 DEMONY W CENIE 1!",
+            "BRAK TOWARU. BRAK NADZIEI.",
+            "KIEROWNIK NIE WYRAŻA ZGODY NA PRZEŻYCIE."
         ];
 
         const PLAYER_HIT_QUOTES = [
@@ -413,7 +420,7 @@
             "Wszystko weszło w negatyw po tym trafieniu!",
             "Nogi mi zesztywniały po tym impulsie!",
             "Urosłem jak gigant po tej dziwnej pigułce!",
-            "Kierownik rejonowy rzucił cenówką prosto w czoło!",
+            "Kierownik zagłady rzucił cenówką prosto w czoło!",
             "Ten zmutowany potwór dziobnął mnie w folię!"
         ];
 
@@ -421,7 +428,7 @@
             "PACJENT ODPYCHA MIOTŁĄ!",
             "NIE DZIŚ, POTWORZE Z WIZJI!",
             "ODSTAW LATARKĘ, OCHRONIARZU!",
-            "POZDRO OD KIEROWNIKA REJONOWEGO!",
+            "POZDRO OD KIEROWNIKA ZAGŁADY!",
             "WOLNOŚĆ DLA PACJENTA!",
             "ZMIECIONY Z ALEJKI!",
             "MIOTŁA NIE ZNA LITOŚCI!"
@@ -440,10 +447,10 @@
         ];
 
         const BOSS_HIT_QUOTES_LVL3 = [
-            "Moja kamizelka rejonowa!",
+            "Moja czerwona kamizelka zagłady!",
             "Promocja na żelki właśnie się skończyła!",
             "Nie strzelaj z pistoletu ochroniarza na alejce!",
-            "Kto zatwierdził tego pacjenta na zmianie?!"
+            "Kasa fiskalna żąda zapłaty w duszach!"
         ];
 
         const PSYCHIATRIST_LINES = [
@@ -457,9 +464,9 @@
             "Zostaw mój służbowy pistolet!"
         ];
         const REGIONAL_MANAGER_LINES = [
-            "Kto tu wpuścił pacjenta z miotłą i pistoletem na alejkę?!",
-            "Zaraz dostaniesz cenówką promocyjną!",
-            "Ta alejka jest zamknięta do odwołania!"
+            "KIEROWNIK NIE WYRAŻA ZGODY NA PRZEŻYCIE.",
+            "PROMOCJA: 3 DEMONY W CENIE 1!",
+            "BRAK TOWARU. BRAK NADZIEI."
         ];
 
         let floatingWhispers = [];
@@ -471,9 +478,20 @@
         let gameState = 'START';
         let currentLevel = 1;
         let hasStolenGun = false;
+        let stolenGunAmmo = 24;
         let finalCheckoutAmbushActive = false;
         let checkoutTerminal = null;
         let shoppingCartTimer = 0;
+        let hellWaveTimer = 0;
+        let hellWaveCount = 0;
+        let shelfFallTimer = 0;
+        let fallingShelves = [];
+        let supplyDropTimer = 0;
+        let alarmSirenTimer = 0;
+
+        function isMobileLowPerf() {
+            return ('ontouchstart' in window) || (navigator.maxTouchPoints > 0) || window.innerWidth < 768;
+        }
 
         function showBossBanner(title, line, duration = 3600) {
             const banner = document.getElementById('psychiatrist-quote-banner');
@@ -599,6 +617,18 @@
                     osc.start(now);
                     osc.stop(now + duration);
                 } catch (e) {}
+            }
+
+            playStoreAlarm() {
+                if (this.muted || !this.ctx) return;
+                this.playTone(620, 'sawtooth', 0.24, 0.09, 940);
+                setTimeout(() => this.playTone(940, 'sawtooth', 0.24, 0.09, 540), 220);
+            }
+
+            playProductExplosion() {
+                if (this.muted || !this.ctx) return;
+                this.playTone(130, 'sawtooth', 0.28, 0.2, 38);
+                setTimeout(() => this.playTone(220, 'square', 0.16, 0.12, 70), 40);
             }
 
             playDeepPsychiatristBass(duration = 2.4) {
@@ -777,15 +807,17 @@
             }
 
             speakWhisper(text, pitchOverride = null) {
-                floatingWhispers.push({
-                    text: `"${text}"`,
-                    x: camera.x + width * (0.22 + Math.random() * 0.56),
-                    y: 125 + Math.random() * 140,
-                    vx: (Math.random() - 0.5) * 0.65,
-                    vy: -0.35,
-                    life: 240,
-                    maxLife: 240
-                });
+                if (floatingWhispers.length < 4) {
+                    floatingWhispers.push({
+                        text: `"${text}"`,
+                        x: camera.x + width * (0.22 + Math.random() * 0.56),
+                        y: 125 + Math.random() * 140,
+                        vx: (Math.random() - 0.5) * 0.65,
+                        vy: -0.35,
+                        life: 240,
+                        maxLife: 240
+                    });
+                }
 
                 if (this.muted) return;
                 if (this.mp3Whispers && this.mp3Whispers.paused) {
@@ -941,9 +973,11 @@
 
         function updateGunUI() {
             const badge = document.getElementById('gun-badge');
+            const ammoEl = document.getElementById('ammo-count');
             const touchGun = document.getElementById('btn-gun');
             if (hasStolenGun) {
                 if (badge) badge.classList.remove('hidden');
+                if (ammoEl) ammoEl.textContent = currentLevel === 3 ? String(stolenGunAmmo) : '∞';
                 if (touchGun) {
                     touchGun.classList.remove('hidden');
                     touchGun.classList.add('flex');
@@ -1007,19 +1041,174 @@
         }
 
         function spawnBark(x, y, text, color = '#fde047') {
+            if (playerBarks.length > 10) playerBarks.shift();
             playerBarks.push({ x, y, text, color, life: 145 });
         }
 
-        function spawnParticles(x, y, color, count) {
-            for (let i = 0; i < count; i++) {
+        function spawnParticles(x, y, color, count, isGore = false) {
+            const maxParticles = isMobileLowPerf() ? 45 : 90;
+            const actualCount = Math.min(count, Math.max(0, maxParticles - particles.length));
+            for (let i = 0; i < actualCount; i++) {
                 particles.push({
                     x, y,
-                    vx: (Math.random() - 0.5) * 6,
-                    vy: (Math.random() - 0.8) * 6,
-                    size: 3 + Math.random() * 4,
+                    vx: (Math.random() - 0.5) * (isGore ? 8.5 : 6),
+                    vy: (Math.random() - 0.85) * (isGore ? 7.5 : 6),
+                    size: (isGore ? 4 : 3) + Math.random() * 4,
                     color,
                     life: 20 + Math.random() * 18
                 });
+            }
+        }
+
+        function spawnCartoonGore(x, y, count = 14) {
+            const colors = ['#dc2626', '#991b1b', '#facc15', '#ef4444'];
+            const maxParticles = isMobileLowPerf() ? 45 : 90;
+            const actualCount = Math.min(count, Math.max(0, maxParticles - particles.length));
+            for (let i = 0; i < actualCount; i++) {
+                particles.push({
+                    x, y,
+                    vx: (Math.random() - 0.5) * 9.5,
+                    vy: -2 - Math.random() * 6.5,
+                    size: 4 + Math.random() * 5,
+                    color: colors[i % colors.length],
+                    life: 24 + Math.random() * 16
+                });
+            }
+        }
+
+        function getSafeSpawnX(preferredX, minX = 120, maxX = 4720) {
+            const safeDist = 260;
+            let candidate = Math.max(minX, Math.min(maxX, preferredX));
+            if (player && typeof player.x === 'number' && Math.abs(candidate - player.x) < safeDist) {
+                const rightCandidate = player.x + safeDist + Math.random() * 160;
+                const leftCandidate = player.x - safeDist - Math.random() * 160;
+                if (rightCandidate <= maxX) {
+                    candidate = rightCandidate;
+                } else if (leftCandidate >= minX) {
+                    candidate = leftCandidate;
+                } else {
+                    candidate = player.x < (minX + maxX) / 2 ? maxX : minX;
+                }
+            }
+            return candidate;
+        }
+
+        function spawnBiedronkaWave() {
+            if (currentLevel !== 3 || !player) return;
+            const maxAlive = isMobileLowPerf() ? 14 : 24;
+            const aliveCount = enemies.filter(e => e.alive).length;
+            if (aliveCount >= maxAlive) return;
+
+            hellWaveCount++;
+            const progressRatio = Math.max(0, Math.min(1, player.x / 4300));
+            const batchSize = Math.min(4, 2 + Math.floor(progressRatio * 2.5));
+            const types = ['biedronka_coat', 'basket_mutant', 'receipt_demon', 'shelf_stalker'];
+            const groundY = 540;
+
+            for (let i = 0; i < batchSize; i++) {
+                if (enemies.filter(e => e.alive).length >= maxAlive) break;
+                const type = types[(hellWaveCount + i) % types.length];
+                const rawX = player.x + (i % 2 === 0 ? 340 + i * 75 : -340 - i * 75);
+                const sx = getSafeSpawnX(rawX, 140, 4660);
+                const dir = player.x < sx ? -1 : 1;
+                const speedBoost = 1 + progressRatio * 0.45 + (hellWaveCount % 3) * 0.08;
+
+                if (type === 'shelf_stalker') {
+                    enemies.push({
+                        x: sx,
+                        y: groundY - 42,
+                        w: 36,
+                        h: 42,
+                        vx: dir * 3.1 * speedBoost,
+                        minX: Math.max(120, sx - 520),
+                        maxX: Math.min(4700, sx + 520),
+                        type: 'shelf_stalker',
+                        alive: true,
+                        ambushTimer: 35
+                    });
+                } else if (type === 'receipt_demon') {
+                    enemies.push({
+                        x: sx,
+                        y: groundY - 50,
+                        w: 38,
+                        h: 50,
+                        vx: dir * 2.0 * speedBoost,
+                        minX: Math.max(120, sx - 500),
+                        maxX: Math.min(4700, sx + 500),
+                        type: 'receipt_demon',
+                        alive: true,
+                        shootTimer: 55
+                    });
+                } else if (type === 'basket_mutant') {
+                    enemies.push({
+                        x: sx,
+                        y: groundY - 48,
+                        w: 42,
+                        h: 48,
+                        vx: dir * 2.2 * speedBoost,
+                        minX: Math.max(120, sx - 520),
+                        maxX: Math.min(4700, sx + 520),
+                        type: 'basket_mutant',
+                        alive: true
+                    });
+                } else {
+                    enemies.push({
+                        x: sx,
+                        y: groundY - 52,
+                        w: 36,
+                        h: 52,
+                        vx: dir * 1.9 * speedBoost,
+                        minX: Math.max(120, sx - 500),
+                        maxX: Math.min(4700, sx + 500),
+                        type: 'biedronka_coat',
+                        alive: true,
+                        shootTimer: 48
+                    });
+                }
+            }
+
+            if (hellWaveCount % 2 === 1) {
+                const joke = nextFromDeck('biedronka_jokes', BIEDRONKA_HELL_LINES);
+                showStoryToast(`🔥 ${joke}`, 2800);
+                spawnBark(player.x + player.facing * 20, player.y - 34, joke, '#fde047');
+            }
+        }
+
+        function spawnBiedronkaSupplies() {
+            if (currentLevel !== 3 || !player) return;
+            const activeUncollected = items.filter(it => !it.collected).length;
+            if (activeUncollected >= 9) return;
+            const sx = getSafeSpawnX(player.x + (Math.random() > 0.35 ? 260 : -240) + (Math.random() - 0.5) * 140, 160, 4640);
+            const sy = Math.random() > 0.5 ? 518 : 395;
+            const roll = Math.random();
+            const type = roll < 0.42 ? 'ammo' : (roll < 0.78 ? 'medkit' : 'promo_bonus');
+            items.push({ x: sx, y: sy, type, collected: false });
+        }
+
+        function triggerShelfCollapse() {
+            if (currentLevel !== 3 || !player) return;
+            if (fallingShelves.length >= 2) return;
+            const sx = getSafeSpawnX(player.x + (Math.random() > 0.3 ? 210 : -190), 220, 4560);
+            fallingShelves.push({
+                x: sx,
+                y: 235,
+                w: 74,
+                h: 52,
+                warnTimer: 55,
+                vy: 0,
+                fallen: false,
+                life: 240
+            });
+            spawnBark(sx - 20, 215, '⚠️ REGAL SIĘ CHWIEJE!', '#fca5a5');
+        }
+
+        function triggerExplodingProduct(x, y) {
+            sound.playProductExplosion();
+            camera.shake = 10;
+            spawnCartoonGore(x, y, 16);
+            spawnBark(x - 24, y - 16, '💥 WYBUCH PRODUKTU NA PROMOCJI!', '#fde047');
+            if (player && Math.hypot((player.x + player.w / 2) - x, (player.y + player.h / 2) - y) < 76) {
+                applyDamage(14, '💥 Eksplodujący produkt na promocji ranił pacjenta!', null, '💥 Wybuch cenówki i puszki!');
             }
         }
 
@@ -1093,7 +1282,7 @@
             camera.shake = 12;
             sound.poisonHit();
             showBossBanner(
-                '🚨 ZWROT AKCJI PRZY KASACH — KASA SAMOOBSŁUGOWA & KOSZYK:',
+                '🚨 KASA SAMOOBSŁUGOWA WZYWA POMOC!',
                 'Nieoczekiwany towar w strefie pakowania! Pędzący koszyk rusza!',
                 4200
             );
@@ -1112,9 +1301,15 @@
             checkpoints = [];
             playerBarks = [];
             floatingWhispers = [];
+            fallingShelves = [];
             finalCheckoutAmbushActive = false;
             checkoutTerminal = null;
             shoppingCartTimer = 0;
+            hellWaveTimer = 95;
+            hellWaveCount = 0;
+            shelfFallTimer = 110;
+            supplyDropTimer = 80;
+            alarmSirenTimer = 0;
 
             const groundY = 540;
             const addPlat = (x, y, w, h, type = 'solid', label = '') => {
@@ -1269,8 +1464,9 @@
                 };
             } else {
                 hasStolenGun = true;
-                document.getElementById('zone-title').textContent = 'BIEDRONKA • PISTOLET OCHRONIARZA & KIEROWNIK REJONOWY';
-                document.getElementById('boss-label').textContent = '🛒 Kierownik Rejonowy:';
+                stolenGunAmmo = 28;
+                document.getElementById('zone-title').textContent = 'BIEDRONKA – PIEKŁO NA PROMOCJI • KIEROWNIK ZAGŁADY';
+                document.getElementById('boss-label').textContent = '👹 Kierownik Zagłady:';
 
                 addPlat(290, 430, 170, 24, 'solid');
                 addPlat(540, 345, 170, 24, 'solid');
@@ -1284,69 +1480,76 @@
                 addPlat(2250, 410, 170, 24, 'solid');
                 addPlat(2520, 320, 170, 24, 'astral', 'STREFA GOŁĘBI W SKLEPIE');
                 addPlat(2780, 410, 160, 24, 'solid');
-                addPlat(3025, 460, 125, 24, 'astral', 'ZAPLECZE KIEROWNIKA');
+                addPlat(3025, 460, 125, 24, 'astral', 'ZAPLECZE ZAGŁADY');
 
                 addPlat(3350, 420, 170, 24, 'solid');
                 addPlat(3620, 330, 170, 24, 'astral', 'STRZAŁ Z PISTOLETU [R]!');
                 addPlat(3900, 420, 170, 24, 'solid');
-                addPlat(4180, 330, 170, 24, 'astral', 'GABINET KIEROWNIKA REJ.');
+                addPlat(4180, 330, 170, 24, 'astral', 'TRON KIEROWNIKA ZAGŁADY');
 
                 decorations.push(
                     { x: 130, y: groundY - 56, type: 'shelf' },
-                    { x: 250, y: groundY - 125, type: 'sign', text: 'BIEDRONKA: MASZ ZAWINIĘTY PISTOLET OCHRONIARZA [R/ENTER]!' },
+                    { x: 250, y: groundY - 125, type: 'sign', text: 'BIEDRONKA – PIEKŁO NA PROMOCJI! ZBIERAJ 🔫 AMUNICJĘ I ➕ APTECZKI!' },
                     { x: 660, y: groundY - 56, type: 'shelf' },
-                    { x: 1140, y: groundY - 125, type: 'sign', text: 'CENÓWKI KIEROWNIKA POWIĘKSZAJĄ PACJENTA JAK GIGANTA!' },
+                    { x: 1140, y: groundY - 125, type: 'sign', text: 'UWAGA NA WÓZKI, WYBUCHOWE PRODUKTY I WALĄCE SIĘ REGAŁY!' },
                     { x: 1530, y: groundY - 56, type: 'shelf' },
                     { x: 2680, y: groundY - 56, type: 'shelf' },
-                    { x: 3200, y: groundY - 125, type: 'sign', text: 'KONIEC ALEJKI — TU CZEKA KIEROWNIK REJONOWY!' }
+                    { x: 3200, y: groundY - 125, type: 'sign', text: 'FINAŁ ALEJKI — KIEROWNIK ZAGŁADY Z KASĄ FISKALNĄ!' }
                 );
 
                 enemies.push(
-                    { x: 520, y: groundY - 52, w: 38, h: 52, vx: 1.7, minX: 420, maxX: 880, type: 'security_guard', alive: true, shootTimer: 40 },
-                    { x: 640, y: 270, w: 36, h: 30, vx: -2.2, minX: 380, maxX: 880, type: 'talking_pigeon', alive: true, baseY: 270, phase: 0.4, talkTimer: 90 },
-                    { x: 1240, y: groundY - 52, w: 38, h: 52, vx: 1.8, minX: 1100, maxX: 1850, type: 'security_guard', alive: true, shootTimer: 28 },
-                    { x: 1440, y: 245, w: 36, h: 30, vx: 2.4, minX: 1180, maxX: 1840, type: 'talking_pigeon', alive: true, baseY: 245, phase: 1.5, talkTimer: 120 },
-                    { x: 1720, y: groundY - 52, w: 38, h: 52, vx: -1.9, minX: 1200, maxX: 1870, type: 'security_guard', alive: true, shootTimer: 55 },
-                    { x: 2240, y: groundY - 52, w: 38, h: 52, vx: 2.0, minX: 2100, maxX: 2940, type: 'security_guard', alive: true, shootTimer: 32 },
-                    { x: 2380, y: 255, w: 36, h: 30, vx: -2.5, minX: 2140, maxX: 2920, type: 'talking_pigeon', alive: true, baseY: 255, phase: 2.1, talkTimer: 75 },
-                    { x: 2640, y: 220, w: 36, h: 30, vx: 2.3, minX: 2350, maxX: 2950, type: 'talking_pigeon', alive: true, baseY: 220, phase: 0.8, talkTimer: 140 },
-                    { x: 2820, y: groundY - 52, w: 38, h: 52, vx: -1.8, minX: 2400, maxX: 2970, type: 'security_guard', alive: true, shootTimer: 50 }
+                    { x: 460, y: groundY - 52, w: 36, h: 52, vx: 1.9, minX: 360, maxX: 880, type: 'biedronka_coat', alive: true, shootTimer: 36 },
+                    { x: 610, y: groundY - 48, w: 42, h: 48, vx: -2.1, minX: 380, maxX: 880, type: 'basket_mutant', alive: true },
+                    { x: 760, y: groundY - 50, w: 38, h: 50, vx: 2.2, minX: 440, maxX: 890, type: 'receipt_demon', alive: true, shootTimer: 52 },
+                    { x: 840, y: groundY - 42, w: 36, h: 42, vx: -3.0, minX: 480, maxX: 900, type: 'shelf_stalker', alive: true, ambushTimer: 25 },
+                    { x: 1180, y: groundY - 52, w: 36, h: 52, vx: 2.0, minX: 1100, maxX: 1850, type: 'biedronka_coat', alive: true, shootTimer: 28 },
+                    { x: 1350, y: groundY - 48, w: 42, h: 48, vx: -2.2, minX: 1120, maxX: 1850, type: 'basket_mutant', alive: true },
+                    { x: 1520, y: groundY - 50, w: 38, h: 50, vx: 2.3, minX: 1150, maxX: 1860, type: 'receipt_demon', alive: true, shootTimer: 44 },
+                    { x: 1680, y: groundY - 42, w: 36, h: 42, vx: -3.1, minX: 1200, maxX: 1870, type: 'shelf_stalker', alive: true, ambushTimer: 20 },
+                    { x: 1790, y: groundY - 52, w: 38, h: 52, vx: -1.9, minX: 1250, maxX: 1880, type: 'security_guard', alive: true, shootTimer: 60 },
+                    { x: 2180, y: groundY - 52, w: 36, h: 52, vx: 2.2, minX: 2100, maxX: 2940, type: 'biedronka_coat', alive: true, shootTimer: 32 },
+                    { x: 2350, y: groundY - 48, w: 42, h: 48, vx: -2.4, minX: 2120, maxX: 2940, type: 'basket_mutant', alive: true },
+                    { x: 2510, y: groundY - 50, w: 38, h: 50, vx: 2.4, minX: 2150, maxX: 2950, type: 'receipt_demon', alive: true, shootTimer: 46 },
+                    { x: 2660, y: groundY - 42, w: 36, h: 42, vx: -3.2, minX: 2200, maxX: 2960, type: 'shelf_stalker', alive: true, ambushTimer: 18 },
+                    { x: 2740, y: 245, w: 36, h: 30, vx: -2.4, minX: 2300, maxX: 2960, type: 'talking_pigeon', alive: true, baseY: 245, phase: 1.2, talkTimer: 95 },
+                    { x: 2890, y: groundY - 52, w: 38, h: 52, vx: -2.0, minX: 2400, maxX: 2980, type: 'security_guard', alive: true, shootTimer: 50 }
                 );
 
                 checkpoints.push({
                     x: 3190,
                     y: groundY - 64,
                     activated: false,
-                    zone: 'STREFA KIEROWNIKA REJONOWEGO (FINAŁ!)'
+                    zone: 'STREFA KIEROWNIKA ZAGŁADY (FINAŁ!)'
                 });
 
                 boss = {
                     x: 4100,
-                    y: groundY - 82,
-                    w: 56,
-                    h: 82,
-                    vx: -2.3,
-                    minX: 3450,
-                    maxX: 4520,
-                    hp: 4,
-                    maxHp: 4,
+                    y: groundY - 96,
+                    w: 68,
+                    h: 96,
+                    vx: -2.4,
+                    minX: 3420,
+                    maxX: 4540,
+                    hp: 5,
+                    maxHp: 5,
                     alive: true,
                     throwTimer: 0,
+                    summonTimer: 95,
                     invulnTimer: 0,
                     kind: 'regional_manager'
                 };
             }
 
             items.push(
-                { x: 350, y: 390, type: 'jelly', collected: false },
-                { x: 590, y: 300, type: 'foil', collected: false },
-                { x: 985, y: 430, type: 'jelly', collected: false },
-                { x: 1510, y: 280, type: 'foil', collected: false },
-                { x: 1760, y: 210, type: 'jelly', collected: false },
-                { x: 2330, y: 370, type: 'jelly', collected: false },
-                { x: 2600, y: 280, type: 'foil', collected: false },
-                { x: 3430, y: 380, type: 'foil', collected: false },
-                { x: 3980, y: 380, type: 'jelly', collected: false }
+                { x: 350, y: 390, type: levelNum === 3 ? 'medkit' : 'jelly', collected: false },
+                { x: 590, y: 300, type: levelNum === 3 ? 'ammo' : 'foil', collected: false },
+                { x: 985, y: 430, type: levelNum === 3 ? 'promo_bonus' : 'jelly', collected: false },
+                { x: 1510, y: 280, type: levelNum === 3 ? 'ammo' : 'foil', collected: false },
+                { x: 1760, y: 210, type: levelNum === 3 ? 'medkit' : 'jelly', collected: false },
+                { x: 2330, y: 370, type: levelNum === 3 ? 'ammo' : 'jelly', collected: false },
+                { x: 2600, y: 280, type: levelNum === 3 ? 'promo_bonus' : 'foil', collected: false },
+                { x: 3430, y: 380, type: levelNum === 3 ? 'medkit' : 'foil', collected: false },
+                { x: 3980, y: 380, type: levelNum === 3 ? 'ammo' : 'jelly', collected: false }
             );
 
             exitDoor = {
@@ -1370,17 +1573,23 @@
                 particles = [];
                 playerBarks = [];
                 floatingWhispers = [];
+                fallingShelves = [];
                 finalCheckoutAmbushActive = false;
                 checkoutTerminal = null;
                 shoppingCartTimer = 0;
+                hellWaveTimer = 95;
+                shelfFallTimer = 110;
+                supplyDropTimer = 80;
+                if (currentLevel === 3) stolenGunAmmo = Math.max(stolenGunAmmo, 20);
                 items.forEach(it => { it.collected = false; });
                 if (boss) {
                     boss.alive = true;
                     boss.hp = boss.maxHp;
                     boss.x = 4100;
                     boss.y = 540 - boss.h;
-                    boss.vx = -2.2;
+                    boss.vx = -2.3;
                     boss.throwTimer = 0;
+                    boss.summonTimer = 95;
                     boss.invulnTimer = 0;
                 }
             }
@@ -1442,15 +1651,15 @@
                 : (boss.kind === 'chief_guard' ? BOSS_HIT_QUOTES_LVL2 : BOSS_HIT_QUOTES_LVL1);
             const quote = nextFromDeck('boss_hit_' + boss.kind, quotes);
             const bossName = boss.kind === 'regional_manager'
-                ? 'Kierownik Rejonowy'
+                ? 'Kierownik Zagłady'
                 : (boss.kind === 'chief_guard' ? 'Szef Ochrony' : 'Psychiatra Xanaxar');
 
             boss.hp--;
-            boss.invulnTimer = 50;
-            boss.vx = player.x < boss.x ? 2.5 : -2.5;
-            camera.shake = 12;
+            boss.invulnTimer = 42;
+            boss.vx = player.x < boss.x ? 2.6 : -2.6;
+            camera.shake = 13;
             sound.bossHit();
-            spawnParticles(boss.x + boss.w / 2, boss.y + 24, '#facc15', 26);
+            spawnCartoonGore(boss.x + boss.w / 2, boss.y + 28, 18);
             spawnBark(boss.x, boss.y - 25, `${bossName}: "${quote}"`, '#fde047');
             sound.speakWhisper(quote, 0.65);
 
@@ -1460,20 +1669,28 @@
             if (boss.hp <= 0) {
                 boss.alive = false;
                 player.kills++;
+                spawnCartoonGore(boss.x + boss.w / 2, boss.y + boss.h / 2, 24);
                 document.getElementById('boss-hp-container').classList.add('hidden');
                 if (currentLevel === 1) {
                     showStoryToast('💥 Psychiatra Xanaxar odepchnięty! Biegnij na parking!', 4500);
                 } else if (currentLevel === 2) {
                     showStoryToast('💥 Szef ochrony odepchnięty i pistolet zawinięty! Biegnij do Biedronki!', 4500);
                 } else {
-                    showStoryToast('💥 Kierownik Rejonowy załatwiony! Ruszaj ku wyjściu przy kasach!', 4500);
+                    showStoryToast('💥 KIEROWNIK ZAGŁADY POKONANY! Ruszaj ku wyjściu przy kasach!', 4500);
                 }
             }
         }
 
         function shootStolenGun() {
             if (gameState !== 'PLAYING' || !player || !hasStolenGun || player.gunCooldown > 0 || player.stunTimer > 0) return;
-            player.gunCooldown = 18;
+            if (currentLevel === 3 && stolenGunAmmo <= 0) {
+                spawnBark(player.x, player.y - 26, '🔫 BRAK AMUNICJI! ZBIERAJ PACZKI 🔫 LUB UŻYJ MIOTŁY 🧹!', '#fca5a5');
+                return;
+            }
+            if (currentLevel === 3) {
+                stolenGunAmmo = Math.max(0, stolenGunAmmo - 1);
+            }
+            player.gunCooldown = 16;
             sound.gunShot();
             camera.shake = 5;
 
@@ -1483,21 +1700,22 @@
                 type: 'player_bullet',
                 x: startX,
                 y: startY,
-                vx: player.facing * 11.5,
+                vx: player.facing * 12.2,
                 vy: 0,
                 life: 85
             });
             spawnParticles(startX, startY, '#fde047', 6);
+            updateGunUI();
         }
 
         function triggerBroomSwing() {
             if (gameState !== 'PLAYING' || !player || player.broomCooldown > 0 || player.stunTimer > 0) return;
 
             player.broomSwingTimer = 16;
-            player.broomCooldown = 22;
+            player.broomCooldown = 20;
             sound.broomSwing();
 
-            const reach = Math.round(78 * (player.scale || 1));
+            const reach = Math.round(82 * (player.scale || 1));
             const swingBox = {
                 x: player.facing === 1 ? player.x + player.w - 6 : player.x - reach + 6,
                 y: player.y - 16,
@@ -1505,7 +1723,7 @@
                 h: player.h + 28
             };
 
-            for (let i = 0; i < 12; i++) {
+            for (let i = 0; i < 10; i++) {
                 particles.push({
                     x: swingBox.x + Math.random() * swingBox.w,
                     y: swingBox.y + Math.random() * swingBox.h,
@@ -1527,20 +1745,25 @@
                     player.kills++;
                     player.visionEnergy = Math.min(player.maxVisionEnergy, player.visionEnergy + 18);
 
+                    if (currentLevel === 3 && Math.random() < 0.32) {
+                        triggerExplodingProduct(en.x + en.w / 2, en.y + en.h / 2);
+                    } else {
+                        spawnCartoonGore(en.x + en.w / 2, en.y + en.h / 2, 12);
+                    }
+
                     flyingEnemies.push({
                         x: en.x,
                         y: en.y,
                         w: en.w,
                         h: en.h,
-                        vx: player.facing * 11,
+                        vx: player.facing * 11.5,
                         vy: -11,
                         rot: 0,
                         vrot: player.facing * 0.28,
                         type: en.type,
-                        life: 55
+                        life: 52
                     });
 
-                    spawnParticles(en.x + en.w / 2, en.y + en.h / 2, '#facc15', 18);
                     const quote = en.type === 'talking_pigeon'
                         ? 'GRUUU! ZMIECIONY GOŁĄB!'
                         : nextFromDeck('broom_smash', BROOM_SMASH_QUOTES);
@@ -1555,8 +1778,8 @@
                 if (rectIntersect(swingBox, pBox)) {
                     projectiles.splice(i, 1);
                     hitSomething = true;
-                    spawnParticles(p.x, p.y, '#4ade80', 12);
-                    spawnBark(p.x, p.y - 15, 'ODBIŁEŚ POCISK MIOTŁĄ!', '#86efac');
+                    spawnParticles(p.x, p.y, '#4ade80', 10);
+                    spawnBark(p.x, p.y - 15, p.type === 'shopping_cart' ? 'ZMIOTŁEŚ WÓZEK!' : 'ODBIŁEŚ POCISK MIOTŁĄ!', '#86efac');
                 }
             }
 
@@ -1568,7 +1791,7 @@
             if (checkoutTerminal && checkoutTerminal.alive && rectIntersect(swingBox, checkoutTerminal)) {
                 hitSomething = true;
                 checkoutTerminal.hp--;
-                spawnParticles(checkoutTerminal.x + 20, checkoutTerminal.y + 20, '#ef4444', 18);
+                spawnParticles(checkoutTerminal.x + 20, checkoutTerminal.y + 20, '#ef4444', 14);
                 spawnBark(checkoutTerminal.x - 10, checkoutTerminal.y - 16, 'KASA: "BŁĄD SKANOWANIA!"', '#fca5a5');
                 document.getElementById('boss-hp-bar').style.width = `${Math.max(0, (checkoutTerminal.hp / checkoutTerminal.maxHp) * 100)}%`;
                 document.getElementById('boss-hp-text').textContent = `${Math.max(0, checkoutTerminal.hp)}/${checkoutTerminal.maxHp}`;
@@ -1601,11 +1824,11 @@
                 nextBtn.textContent = 'WEJDŹ NA PARKING (POZIOM 2) ➔';
                 nextBtn.onclick = () => startGame(false, 2);
             } else {
-                document.getElementById('transition-emojis').textContent = '🔫🛒🐞👔';
+                document.getElementById('transition-emojis').textContent = '🔫🔥🛒👹';
                 document.getElementById('transition-tag').textContent = 'POZIOM 2 UKOŃCZONY • ZAWINIĘTO PISTOLET!';
-                document.getElementById('transition-title').textContent = 'BIEDRONKA — KIEROWNIK REJONOWY!';
-                document.getElementById('transition-desc').innerHTML = 'Zwinąłeś <strong class="text-amber-300">pistolet ochroniarza</strong> na parkingu! Wbijasz do <strong class="text-yellow-300">Biedronki</strong> (strzał: <strong class="text-rose-300">R / Enter</strong> lub przycisk <strong>STRZAŁ</strong>), żeby załatwić <strong class="text-rose-400">Kierownika Rejonowego</strong>!';
-                nextBtn.textContent = 'WBIJ DO BIEDRONKI (POZIOM 3) ➔';
+                document.getElementById('transition-title').textContent = 'BIEDRONKA – PIEKŁO NA PROMOCJI!';
+                document.getElementById('transition-desc').innerHTML = 'Zwinąłeś <strong class="text-amber-300">pistolet ochroniarza</strong> na parkingu! Wbijasz w <strong class="text-yellow-300">Piekło na Promocji</strong> — hordy demonów, wózki, wybuchowe produkty i <strong class="text-rose-400">Kierownik Zagłady</strong>!';
+                nextBtn.textContent = 'WBIJ DO PIEKŁA NA PROMOCJI (POZIOM 3) ➔';
                 nextBtn.onclick = () => startGame(false, 3);
             }
 
@@ -1638,8 +1861,8 @@
             document.getElementById('final-crystals').textContent = player.crystals;
             document.getElementById('final-kills').textContent = player.kills;
             let rank = 'Pacjent z Biedronki po Przebudzeniu';
-            if (player.kills >= 16) rank = 'Legenda Szpitala, Parkingu i Alejek';
-            else if (player.kills >= 8) rank = 'Postrach Kierownika Rejonowego';
+            if (player.kills >= 24) rank = 'Król Alejek i Pogromca Kierownika Zagłady';
+            else if (player.kills >= 12) rank = 'Postrach Kierownika Zagłady';
             document.getElementById('enlightenment-rank').textContent = rank;
 
             document.getElementById('victory-screen').classList.remove('hidden');
@@ -1655,7 +1878,7 @@
                 : effectMode;
 
             if (chosen === 'stun') {
-                player.stunTimer = 58;
+                player.stunTimer = 54;
                 player.vx = 0;
                 canvas.classList.add('effect-stun');
                 spawnBark(player.x, player.y - 32, '⚡ STUN! PARALIŻ MIĘŚNI NA CHWILĘ!', '#38bdf8');
@@ -1666,7 +1889,7 @@
             if (chosen === 'giant') {
                 player.giantTimer = 320;
                 setPlayerScale(1.75);
-                spawnParticles(player.x + player.w / 2, player.y + player.h / 2, '#facc15', 22);
+                spawnParticles(player.x + player.w / 2, player.y + player.h / 2, '#facc15', 18);
                 spawnBark(player.x, player.y - 34, '🧬 EFEKT GIGANTA! WIĘKSZY PACJENT I WIĘKSZA MIOTŁA!', '#fde047');
                 showStoryToast('🧬 Piguła / cenówka powiększyła postać (1.75x)!', 2800);
                 return;
@@ -1690,12 +1913,13 @@
         function applyDamage(dmg, toastMsg, effectMode = null, customBark = null) {
             if (!player || player.invulnTimer > 0) return;
             player.hp = Math.max(0, player.hp - dmg);
-            player.invulnTimer = 50;
+            player.invulnTimer = 46;
             camera.shake = 9;
             sound.poisonHit();
+            spawnCartoonGore(player.x + player.w / 2, player.y + player.h / 2, 10);
 
             if (effectMode) {
-                player.visionEnergy = Math.max(0, player.visionEnergy * 0.55);
+                player.visionEnergy = Math.max(0, player.visionEnergy * 0.6);
                 triggerIntoxicationEffect(effectMode);
             } else {
                 spawnBark(player.x, player.y - 25, customBark || nextFromDeck('player_hit_quotes', PLAYER_HIT_QUOTES), '#fda4af');
@@ -1713,6 +1937,50 @@
             if (player.broomSwingTimer > 0) player.broomSwingTimer--;
             if (player.broomCooldown > 0) player.broomCooldown--;
             if (player.gunCooldown > 0) player.gunCooldown--;
+
+            if (currentLevel === 3) {
+                const progressRatio = Math.max(0, Math.min(1, player.x / 4300));
+                alarmSirenTimer++;
+                if (alarmSirenTimer % 165 === 0) {
+                    sound.playStoreAlarm();
+                }
+
+                hellWaveTimer--;
+                if (hellWaveTimer <= 0) {
+                    hellWaveTimer = Math.max(78, Math.round(145 - progressRatio * 55));
+                    spawnBiedronkaWave();
+                }
+
+                shelfFallTimer--;
+                if (shelfFallTimer <= 0) {
+                    shelfFallTimer = Math.max(125, Math.round(210 - progressRatio * 65));
+                    triggerShelfCollapse();
+                }
+
+                supplyDropTimer--;
+                if (supplyDropTimer <= 0) {
+                    supplyDropTimer = 140;
+                    spawnBiedronkaSupplies();
+                }
+
+                shoppingCartTimer--;
+                if (shoppingCartTimer <= 0) {
+                    shoppingCartTimer = Math.max(82, Math.round(145 - progressRatio * 48));
+                    const fromRight = Math.random() > 0.25;
+                    const cartX = fromRight
+                        ? Math.min(4820, player.x + 560)
+                        : Math.max(80, player.x - 560);
+                    projectiles.push({
+                        type: 'shopping_cart',
+                        x: cartX,
+                        y: 540 - 24,
+                        vx: fromRight ? -(6.6 + progressRatio * 2.2) : (6.6 + progressRatio * 2.2),
+                        vy: 0,
+                        life: 210
+                    });
+                    spawnBark(cartX, 472, '🛒 WÓZEK NA PROMOCJI!', '#fde047');
+                }
+            }
 
             if (player.stunTimer > 0) {
                 player.stunTimer--;
@@ -1792,7 +2060,7 @@
                     player.jumpsLeft--;
                     jumpPressedLock = true;
                     sound.jump(isDouble);
-                    spawnParticles(player.x + player.w / 2, player.y + player.h, isDouble ? '#facc15' : '#94a3b8', 7);
+                    spawnParticles(player.x + player.w / 2, player.y + player.h, isDouble ? '#facc15' : '#94a3b8', 6);
                 }
             }
             if (!keys.up) {
@@ -1849,22 +2117,35 @@
 
             for (const it of items) {
                 if (it.collected) continue;
-                const box = { x: it.x - 14, y: it.y - 14, w: 28, h: 28 };
+                const box = { x: it.x - 16, y: it.y - 16, w: 32, h: 32 };
                 if (rectIntersect(player, box)) {
                     it.collected = true;
                     player.crystals++;
                     sound.collectCrystal();
-                    if (it.type === 'jelly') {
-                        player.hp = Math.min(player.maxHp, player.hp + 25);
-                        spawnParticles(it.x, it.y, '#f43f5e', 14);
-                        spawnBark(player.x, player.y - 20, '🍬 Żelki dla pacjenta (+25% HP)!', '#fda4af');
+                    if (it.type === 'jelly' || it.type === 'medkit') {
+                        const heal = it.type === 'medkit' ? 32 : 25;
+                        player.hp = Math.min(player.maxHp, player.hp + heal);
+                        spawnParticles(it.x, it.y, '#f43f5e', 12);
+                        spawnBark(player.x, player.y - 20, `${it.type === 'medkit' ? '➕ Apteczka' : '🍬 Żelki'} (+${heal}% HP)!`, '#fda4af');
+                    } else if (it.type === 'ammo') {
+                        stolenGunAmmo += 8;
+                        updateGunUI();
+                        spawnParticles(it.x, it.y, '#facc15', 12);
+                        spawnBark(player.x, player.y - 20, '🔫 +8 AMUNICJI DO PISTOLETU!', '#fde047');
+                    } else if (it.type === 'promo_bonus') {
+                        player.hp = Math.min(player.maxHp, player.hp + 15);
+                        player.visionEnergy = Math.min(player.maxVisionEnergy, player.visionEnergy + 35);
+                        stolenGunAmmo += 5;
+                        triggerIntoxicationEffect('giant');
+                        updateGunUI();
+                        spawnBark(player.x, player.y - 24, '⚡ SUPER BONUS PROMOCYJNY! HP + WZROK + AMMO + GIGANT!', '#fde047');
                     } else {
                         player.visionEnergy = Math.min(player.maxVisionEnergy, player.visionEnergy + 40);
                         player.poisonTimer = 0;
                         player.poisonType = 'none';
                         player.stunTimer = 0;
                         clearCanvasEffects();
-                        spawnParticles(it.x, it.y, '#38bdf8', 14);
+                        spawnParticles(it.x, it.y, '#38bdf8', 12);
                         spawnBark(player.x, player.y - 20, '🛡️ Czapka z folii zdjęła odurzenie i odnowiła wzrok!', '#7dd3fc');
                     }
                 }
@@ -1876,9 +2157,35 @@
                     checkpoint = { x: cp.x, y: cp.y - 10 };
                     document.getElementById('zone-title').textContent = cp.zone;
                     sound.checkpoint();
-                    spawnParticles(cp.x, cp.y, '#a855f7', 22);
+                    spawnParticles(cp.x, cp.y, '#a855f7', 16);
                     showStoryToast(`📍 Punkt kontrolny: ${cp.zone}`, 3000);
                 }
+            }
+
+            for (let i = fallingShelves.length - 1; i >= 0; i--) {
+                const sh = fallingShelves[i];
+                sh.life--;
+                if (sh.warnTimer > 0) {
+                    sh.warnTimer--;
+                    if (sh.warnTimer <= 0) {
+                        sh.vy = 2.5;
+                    }
+                } else if (!sh.fallen) {
+                    sh.vy += 0.65;
+                    sh.y += sh.vy;
+                    if (sh.y + sh.h >= 540) {
+                        sh.y = 540 - sh.h;
+                        sh.vy = 0;
+                        sh.fallen = true;
+                        camera.shake = 10;
+                        sound.playProductExplosion();
+                        spawnParticles(sh.x + sh.w / 2, sh.y + sh.h, '#eab308', 12);
+                        if (rectIntersect(player, sh)) {
+                            applyDamage(18, '🗄️ Przewrócony regał spadł na pacjenta!', null, '🗄️ REGAL RUNĄŁ NA ALEJKĘ!');
+                        }
+                    }
+                }
+                if (sh.life <= 0) fallingShelves.splice(i, 1);
             }
 
             if (currentLevel === 3 && boss && !boss.alive && !finalCheckoutAmbushActive && player.x > 4250) {
@@ -1893,7 +2200,7 @@
                         type: 'shopping_cart',
                         x: 4790,
                         y: 540 - 30,
-                        vx: -6.8,
+                        vx: -7.2,
                         vy: 0,
                         life: 240
                     });
@@ -1921,6 +2228,14 @@
                 const dist = Math.hypot(en.x - player.x, en.y - player.y);
                 if (dist < minEnemyDist) minEnemyDist = dist;
 
+                if (en.type === 'shelf_stalker') {
+                    en.ambushTimer = (en.ambushTimer || 30) - 1;
+                    const dirToPlayer = player.x < en.x ? -1 : 1;
+                    if (en.ambushTimer <= 0 && dist < 440) {
+                        en.vx = dirToPlayer * 4.2;
+                    }
+                }
+
                 en.x += en.vx;
                 if (en.x < en.minX || en.x > en.maxX) en.vx *= -1;
 
@@ -1941,21 +2256,23 @@
                     }
                 }
 
-                if ((en.type === 'white_coat' || en.type === 'security_guard') && dist < 480) {
+                if ((en.type === 'white_coat' || en.type === 'security_guard' || en.type === 'biedronka_coat' || en.type === 'receipt_demon') && dist < 520) {
                     en.shootTimer = (en.shootTimer || 60) - 1;
                     if (en.shootTimer <= 0) {
-                        en.shootTimer = 95;
+                        en.shootTimer = en.type === 'receipt_demon' ? 76 : 92;
                         const dir = player.x < en.x ? -1 : 1;
                         if (en.type === 'security_guard' && Math.random() > 0.62) {
                             const gQuote = nextFromDeck('guard_quotes', GUARD_QUOTES);
                             spawnBark(en.x - 10, en.y - 14, `👮‍♂️ "${gQuote}"`, '#93c5fd');
                         }
                         projectiles.push({
-                            type: en.type === 'security_guard' ? 'taser' : 'syringe',
+                            type: en.type === 'security_guard'
+                                ? 'taser'
+                                : (en.type === 'receipt_demon' ? 'price_tag' : 'syringe'),
                             x: en.x + en.w / 2,
                             y: en.y + 20,
-                            vx: dir * 5.8,
-                            vy: -0.3,
+                            vx: dir * (en.type === 'receipt_demon' ? 6.5 : 5.8),
+                            vy: en.type === 'receipt_demon' ? -2.2 : -0.3,
                             life: 170
                         });
                         sound.throwPill();
@@ -1968,11 +2285,17 @@
                         applyDamage(15, '🕊️ Gadający gołąb dziobnął pacjenta!', 'invert', '🕊️ Gołąb: "Gruuu! Oddawaj okruchy!"');
                     } else if (en.type === 'security_guard') {
                         applyDamage(20, '👮‍♂️ Ochroniarz sparaliżował pacjenta!', 'stun', '👮‍♂️ Ochroniarz: "Stój w miejscu!"');
+                    } else if (en.type === 'basket_mutant') {
+                        applyDamage(22, '🛒 Mutant z koszykiem wbił pacjenta w regał!', null, '🛒 MUTANT Z KOSZYKIEM!');
+                    } else if (en.type === 'receipt_demon') {
+                        applyDamage(20, '🧾 Demon paragonem pociął pacjenta!', 'invert', '🧾 PARAGON ZAGŁADY!');
+                    } else if (en.type === 'shelf_stalker') {
+                        applyDamage(22, '👹 Potwór wyskoczył zza regału!', null, '👹 ZZA REGAŁU!');
                     } else {
-                        const isSyringe = en.type === 'white_coat';
+                        const isSyringe = en.type === 'white_coat' || en.type === 'biedronka_coat';
                         applyDamage(
                             isSyringe ? 22 : 18,
-                            isSyringe ? '💉 Biały kitel wbił strzykawkę!' : '😈 Zderzenie z demonem korytarza!',
+                            isSyringe ? '💉 Demoniczny pracownik wbił strzykawkę!' : '😈 Zderzenie z demonem korytarza!',
                             isSyringe ? 'invert' : 'trip'
                         );
                     }
@@ -1984,7 +2307,7 @@
                 if (bDist < minEnemyDist) minEnemyDist = bDist;
 
                 const bossTitle = boss.kind === 'regional_manager'
-                    ? '👔 KIEROWNIK REJONOWY BIEDRONKI (GŁĘBOKI GŁOS):'
+                    ? '👹 KIEROWNIK ZAGŁADY — BIEDRONKA (GŁĘBOKI GŁOS):'
                     : (boss.kind === 'chief_guard'
                         ? '👮‍♂️ SZEF OCHRONY PARKINGU (GŁĘBOKI GŁOS):'
                         : '🩺 MAG XANAXAR — OPĘTANY PSYCHIATRA (GŁĘBOKI GŁOS):');
@@ -1992,7 +2315,7 @@
                     ? REGIONAL_MANAGER_LINES
                     : (boss.kind === 'chief_guard' ? CHIEF_GUARD_LINES : PSYCHIATRIST_LINES);
 
-                if (!bossIntroduced && bDist < 680) {
+                if (!bossIntroduced && bDist < 720) {
                     bossIntroduced = true;
                     document.getElementById('boss-hp-container').classList.remove('hidden');
                     sound.speakPsychiatristLine(nextFromDeck('boss_intro_' + boss.kind, bossLinesPool), true, bossTitle);
@@ -2002,17 +2325,42 @@
                 boss.x += boss.vx;
                 if (boss.x < boss.minX || boss.x > boss.maxX) boss.vx *= -1;
 
-                if (bDist < 620) {
+                if (boss.kind === 'regional_manager' && bDist < 780) {
+                    boss.summonTimer = (boss.summonTimer || 95) - 1;
+                    if (boss.summonTimer <= 0) {
+                        boss.summonTimer = 150;
+                        const maxAlive = isMobileLowPerf() ? 14 : 24;
+                        if (enemies.filter(e => e.alive).length < maxAlive) {
+                            const minionX = getSafeSpawnX(boss.x - 160, 3320, 4640);
+                            enemies.push({
+                                x: minionX,
+                                y: 540 - 48,
+                                w: 38,
+                                h: 48,
+                                vx: player.x < minionX ? -2.6 : 2.6,
+                                minX: 3300,
+                                maxX: 4680,
+                                type: Math.random() > 0.5 ? 'receipt_demon' : 'basket_mutant',
+                                alive: true,
+                                shootTimer: 45
+                            });
+                            spawnBark(minionX, 470, '👹 PODWŁADNY KIEROWNIKA ZAGŁADY!', '#fca5a5');
+                        }
+                    }
+                }
+
+                if (bDist < 660) {
                     boss.throwTimer++;
-                    if (boss.throwTimer >= 72) {
+                    const interval = boss.kind === 'regional_manager' ? 54 : 72;
+                    if (boss.throwTimer >= interval) {
                         boss.throwTimer = 0;
                         const dir = player.x < boss.x ? -1 : 1;
                         projectiles.push({
                             type: boss.kind === 'regional_manager' ? 'price_tag' : 'pill',
                             x: boss.x + boss.w / 2,
                             y: boss.y + 28,
-                            vx: dir * (4.8 + Math.random() * 1.6),
-                            vy: -5.2,
+                            vx: dir * (5.2 + Math.random() * 1.8),
+                            vy: -5.4,
                             life: 210
                         });
                         sound.throwPill();
@@ -2023,7 +2371,7 @@
                 }
 
                 if (rectIntersect(player, boss)) {
-                    applyDamage(25, `⚠️ ${boss.kind === 'regional_manager' ? 'Kierownik Rejonowy' : (boss.kind === 'chief_guard' ? 'Szef ochrony' : 'Psychiatra Xanaxar')} dopadł pacjenta!`, 'invert');
+                    applyDamage(25, `⚠️ ${boss.kind === 'regional_manager' ? 'Kierownik Zagłady' : (boss.kind === 'chief_guard' ? 'Szef ochrony' : 'Psychiatra Xanaxar')} dopadł pacjenta!`, 'invert');
                 }
             }
 
@@ -2048,7 +2396,11 @@
                             en.alive = false;
                             hit = true;
                             player.kills++;
-                            spawnParticles(en.x + en.w / 2, en.y + en.h / 2, '#facc15', 16);
+                            if (currentLevel === 3 && Math.random() < 0.28) {
+                                triggerExplodingProduct(en.x + en.w / 2, en.y + en.h / 2);
+                            } else {
+                                spawnCartoonGore(en.x + en.w / 2, en.y + en.h / 2, 12);
+                            }
                             spawnBark(en.x, en.y - 16, '🔫 TRAFIONY Z PISTOLETU OCHRONIARZA!', '#fde047');
                             break;
                         }
@@ -2060,7 +2412,7 @@
                     if (!hit && checkoutTerminal && checkoutTerminal.alive && rectIntersect({ x: p.x - 10, y: p.y - 8, w: 20, h: 16 }, checkoutTerminal)) {
                         hit = true;
                         checkoutTerminal.hp--;
-                        spawnParticles(checkoutTerminal.x + 20, checkoutTerminal.y + 20, '#fde047', 16);
+                        spawnParticles(checkoutTerminal.x + 20, checkoutTerminal.y + 20, '#fde047', 14);
                         spawnBark(checkoutTerminal.x - 10, checkoutTerminal.y - 16, '🔫 KASA TRAFIONA!', '#fde047');
                         document.getElementById('boss-hp-bar').style.width = `${Math.max(0, (checkoutTerminal.hp / checkoutTerminal.maxHp) * 100)}%`;
                         document.getElementById('boss-hp-text').textContent = `${Math.max(0, checkoutTerminal.hp)}/${checkoutTerminal.maxHp}`;
@@ -2079,7 +2431,7 @@
                     const cBox = { x: p.x - 18, y: p.y - 12, w: 36, h: 26 };
                     if (rectIntersect(player, cBox)) {
                         projectiles.splice(i, 1);
-                        applyDamage(18, '🛒 Pędzący koszyk wjechał w pacjenta!', 'trip');
+                        applyDamage(18, '🛒 Pędzący wózek sklepowy wjechał w pacjenta!', 'trip');
                         continue;
                     }
                     if (p.life <= 0) projectiles.splice(i, 1);
@@ -2157,7 +2509,10 @@
             const hallucinationMode = player && (player.visionActive || player.poisonTimer > 0);
 
             if (currentLevel === 3) {
-                ctx.fillStyle = hallucinationMode ? '#291d06' : '#181308';
+                const strobeRed = Math.floor(Date.now() / 240) % 2 === 0;
+                ctx.fillStyle = strobeRed
+                    ? (hallucinationMode ? '#380915' : '#24090d')
+                    : (hallucinationMode ? '#291d06' : '#181308');
             } else if (currentLevel === 2) {
                 ctx.fillStyle = hallucinationMode ? '#0a192f' : '#050811';
             } else {
@@ -2203,10 +2558,11 @@
                     ctx.fill();
                 }
             } else {
+                const sirenOn = Math.floor(Date.now() / 240) % 2 === 0;
                 for (let sx = 200; sx < 4800; sx += 440) {
-                    ctx.fillStyle = '#eab308';
+                    ctx.fillStyle = sirenOn ? '#ef4444' : '#eab308';
                     ctx.fillRect(sx, 110, 120, 10);
-                    ctx.fillStyle = 'rgba(250, 204, 21, 0.08)';
+                    ctx.fillStyle = sirenOn ? 'rgba(239, 68, 68, 0.11)' : 'rgba(250, 204, 21, 0.08)';
                     ctx.fillRect(sx - 20, 120, 160, 420);
                 }
             }
@@ -2253,6 +2609,27 @@
                     ctx.font = 'bold 11px Inter, sans-serif';
                     ctx.fillText(dec.text, dec.x, dec.y);
                 }
+            }
+
+            for (const sh of fallingShelves) {
+                ctx.save();
+                if (sh.warnTimer > 0) {
+                    ctx.strokeStyle = '#ef4444';
+                    ctx.lineWidth = 2;
+                    ctx.strokeRect(sh.x - 2, 540 - sh.h - 2, sh.w + 4, sh.h + 4);
+                    ctx.fillStyle = '#fca5a5';
+                    ctx.font = 'bold 10px Inter, sans-serif';
+                    ctx.fillText('SPADA!', sh.x + 14, 536 - sh.h);
+                }
+                ctx.fillStyle = '#78350f';
+                ctx.fillRect(sh.x, sh.y, sh.w, sh.h);
+                ctx.fillStyle = '#facc15';
+                ctx.fillRect(sh.x + 6, sh.y + 8, 20, 10);
+                ctx.fillStyle = '#ef4444';
+                ctx.fillRect(sh.x + 34, sh.y + 8, 24, 10);
+                ctx.fillStyle = '#22c55e';
+                ctx.fillRect(sh.x + 10, sh.y + 26, 28, 10);
+                ctx.restore();
             }
 
             for (const plat of platforms) {
@@ -2316,7 +2693,14 @@
             for (const it of items) {
                 if (it.collected) continue;
                 ctx.font = '20px sans-serif';
-                ctx.fillText(it.type === 'jelly' ? '🍬' : '🛡️', it.x - 10, it.y + 7);
+                const icon = it.type === 'medkit'
+                    ? '➕'
+                    : (it.type === 'ammo'
+                        ? '🔫'
+                        : (it.type === 'promo_bonus'
+                            ? '⚡'
+                            : (it.type === 'jelly' ? '🍬' : '🛡️')));
+                ctx.fillText(icon, it.x - 10, it.y + 7);
             }
 
             for (const en of enemies) {
@@ -2352,18 +2736,26 @@
                 ctx.lineWidth = 2;
                 ctx.stroke();
 
+                if (boss.kind === 'regional_manager') {
+                    ctx.fillStyle = '#0f172a';
+                    ctx.fillRect(boss.x + boss.w / 2 - 14, floatY + boss.h - 24, 28, 22);
+                    ctx.fillStyle = '#facc15';
+                    ctx.fillRect(boss.x + boss.w / 2 - 10, floatY + boss.h - 20, 20, 8);
+                }
+
                 ctx.fillStyle = hallucinationMode ? '#ef4444' : '#fef08a';
-                ctx.fillRect(boss.x + 17, floatY + 24, 7, 5);
-                ctx.fillRect(boss.x + 32, floatY + 24, 7, 5);
-                if (hallucinationMode) {
-                    ctx.fillRect(boss.x + 25, floatY + 15, 6, 5);
+                ctx.fillRect(boss.x + 19, floatY + 26, 8, 5);
+                ctx.fillRect(boss.x + boss.w - 27, floatY + 26, 8, 5);
+                if (hallucinationMode || boss.kind === 'regional_manager') {
+                    ctx.fillStyle = '#facc15';
+                    ctx.fillRect(boss.x + boss.w / 2 - 3, floatY + 15, 6, 5);
                 }
                 ctx.font = 'bold 11px Inter, sans-serif';
                 ctx.fillStyle = '#fde047';
                 const bTag = boss.kind === 'regional_manager'
-                    ? (hallucinationMode ? 'ARCYDEMON KIEROWNIK' : 'KIEROWNIK REJONOWY')
+                    ? 'KIEROWNIK ZAGŁADY'
                     : (boss.kind === 'chief_guard' ? 'SZEF OCHRONY' : 'PSYCHIATRA XANAXAR');
-                ctx.fillText(bTag, boss.x - 38, floatY - 10);
+                ctx.fillText(bTag, boss.x - 36, floatY - 10);
                 ctx.restore();
             }
 
@@ -2396,9 +2788,9 @@
                     ctx.fillRect(p.x - 4, p.y - 2, 8, 4);
                 } else if (p.type === 'price_tag') {
                     ctx.fillStyle = '#facc15';
-                    ctx.fillRect(p.x - 8, p.y - 6, 16, 12);
+                    ctx.fillRect(p.x - 9, p.y - 7, 18, 14);
                     ctx.fillStyle = '#dc2626';
-                    ctx.fillRect(p.x - 5, p.y - 3, 10, 4);
+                    ctx.fillRect(p.x - 6, p.y - 3, 12, 4);
                 } else {
                     ctx.fillStyle = '#facc15';
                     ctx.fillRect(p.x - 7, p.y - 4, 7, 8);
@@ -2468,6 +2860,12 @@
 
             ctx.restore();
 
+            if (currentLevel === 3 && Math.floor(Date.now() / 240) % 2 === 0) {
+                ctx.strokeStyle = 'rgba(239, 68, 68, 0.42)';
+                ctx.lineWidth = 6;
+                ctx.strokeRect(0, 0, width, height);
+            }
+
             if (player && player.visionActive) {
                 ctx.strokeStyle = 'rgba(192, 132, 252, 0.55)';
                 ctx.lineWidth = 10;
@@ -2510,7 +2908,40 @@
                 return;
             }
 
-            if (type === 'devil') {
+            if (type === 'biedronka_coat') {
+                ctx.fillStyle = '#fef08a';
+                ctx.fillRect(x, y, w, h);
+                ctx.fillStyle = '#ef4444';
+                ctx.fillRect(x + 4, y + 20, w - 8, 12);
+                ctx.fillStyle = '#0f172a';
+                ctx.fillRect(x + 8, y + 10, 5, 4);
+                ctx.fillRect(x + 22, y + 10, 5, 4);
+            } else if (type === 'basket_mutant') {
+                ctx.fillStyle = '#7f1d1d';
+                ctx.fillRect(x, y + 8, w, h - 8);
+                ctx.strokeStyle = '#facc15';
+                ctx.lineWidth = 2.5;
+                ctx.strokeRect(x - 6, y + 16, w + 12, 18);
+                ctx.fillStyle = '#ef4444';
+                ctx.fillRect(x + 8, y + 12, 5, 5);
+                ctx.fillRect(x + 24, y + 12, 5, 5);
+            } else if (type === 'receipt_demon') {
+                ctx.fillStyle = '#991b1b';
+                ctx.fillRect(x, y + 6, w, h - 6);
+                ctx.fillStyle = '#f8fafc';
+                ctx.fillRect(x - 10, y + 18, 14, 24);
+                ctx.fillStyle = '#facc15';
+                ctx.fillRect(x + 8, y + 12, 5, 4);
+                ctx.fillRect(x + 23, y + 12, 5, 4);
+            } else if (type === 'shelf_stalker') {
+                ctx.fillStyle = '#4c0519';
+                ctx.fillRect(x, y + 6, w, h - 6);
+                ctx.fillStyle = '#facc15';
+                ctx.fillRect(x + 6, y + 12, 6, 5);
+                ctx.fillRect(x + 22, y + 12, 6, 5);
+                ctx.fillStyle = '#ef4444';
+                ctx.fillRect(x + 10, y + 24, 16, 5);
+            } else if (type === 'devil') {
                 ctx.fillStyle = '#b91c1c';
                 ctx.fillRect(x, y + 8, w, h - 8);
                 ctx.fillStyle = '#fef08a';
@@ -2648,6 +3079,10 @@
             document.getElementById('desktop-hint').classList.remove('hidden');
             updateTouchVisibility();
             sound.triggerNextWhisper();
+            if (levelNum === 3) {
+                sound.playStoreAlarm();
+                showStoryToast('🚨 BIEDRONKA – PIEKŁO NA PROMOCJI! KIEROWNIK NIE WYRAŻA ZGODY NA PRZEŻYCIE.', 3800);
+            }
         }
 
         document.getElementById('start-btn').addEventListener('click', () => startGame(false, 1));
